@@ -561,6 +561,13 @@ cd rustyfiles
 .\scripts\install.ps1 -Uninstall
 ```
 
+On Linux (Arch and others without a package too), from the cloned folder; it installs into `~/.local`, without root:
+
+```bash
+./scripts/install.sh              # builds, then installs for your user
+./scripts/install.sh --uninstall
+```
+
 `cargo run --release -p rf-app --bin rustyfiles` starts it without installing. The macOS app lives in `macos/` and
 `crates/rf-mac`, outside the Windows workspace.
 
